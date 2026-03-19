@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Cleaner",
+  "version": "1.0",
+  "description": "Hide Shorts, skip ads, and filter comments on YouTube.",
+
+  "permissions": [
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "*://www.youtube.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+    "web_accessible_resources": [
+    {
+      "resources": ["juno.png"],
+      "matches": ["*://www.youtube.com/*"]
+    }
+  ]
+}
